@@ -1,0 +1,4 @@
+Host *
+  IdentityFile {{ ssh_key_path }}/{{ ssh_key_name }}
+  IdentityFile {{ ssh_key_path }}/{{ ssh_signed_cert_name }}
+  StrictHostKeyChecking no

@@ -1,0 +1,9 @@
+#SPDX-License-Identifier: MIT-0
+---
+# defaults file for ssh-pre-config
+ssh_key_path: "~/.ssh/"
+ssh_key_name: "id_rsa"
+ssh_signed_cert_name: "signed-cert.pub"
+
+# Get form environement 
+# vault_url: 
